@@ -1,0 +1,38 @@
+{
+	"name": "power-teal",
+	"displayName": "Power Teal",
+	"description": "A dark theme inspired by iconic Japanese power tool aesthetics with distinctive teal accents.",
+	"version": "0.1.0",
+	"publisher": "breaking-brake",
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"Theme",
+		"Dark Theme",
+		"Teal",
+		"Industrial"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Power Teal",
+				"uiTheme": "vs-dark",
+				"path": "./themes/power-teal-color-theme.json"
+			}
+		]
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/breaking-brake/power-teal-vscode-theme"
+	},
+	"license": "MIT",
+	"icon": "images/icon.png",
+	"galleryBanner": {
+		"color": "#161e1e",
+		"theme": "dark"
+	}
+}

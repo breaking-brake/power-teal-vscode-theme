@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="tealGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00B0B9"/>
+      <stop offset="100%" style="stop-color:#008C95"/>
+    </linearGradient>
+    <linearGradient id="darkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#242c2c"/>
+      <stop offset="100%" style="stop-color:#161e1e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="128" height="128" rx="16" ry="16" fill="url(#darkGradient)"/>
+
+  <!-- Power bolt shape -->
+  <polygon
+    points="70,20 45,58 58,58 38,108 85,55 68,55 88,20"
+    fill="url(#tealGradient)"
+  />
+
+  <!-- Accent lines -->
+  <rect x="16" y="112" width="96" height="4" rx="2" fill="#008C95" opacity="0.6"/>
+  <rect x="16" y="12" width="40" height="4" rx="2" fill="#00B0B9" opacity="0.4"/>
+</svg>
