@@ -1,6 +1,6 @@
 # Power Teal
 
-A dark theme for Visual Studio Code inspired by industrial power tool aesthetics with distinctive teal accents on a dark background.
+A dark theme for Visual Studio Code featuring that iconic teal — the color trusted by craftsmen in workshops around the world. Power up your coding environment with professional-grade aesthetics.
 
 ## Features
 
